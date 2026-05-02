@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "catfield.vercel.app" }],
+      "destination": "https://catfield.gojaehyun.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "catfield.vercel.app" }],
+      "destination": "https://catfield.gojaehyun.com/:path*",
+      "permanent": true
+    }
+  ]
+}
