@@ -26,6 +26,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko" className={`${geistSans.variable} h-full antialiased`}>
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5213198969974533"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-full h-full flex flex-col">{children}</body>
     </html>
   );
